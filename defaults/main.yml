@@ -72,7 +72,6 @@ var_auditd_space_left_action: email|exec|single|halt
 DISA_STIG_RHEL_10_001020: true
 DISA_STIG_RHEL_10_001030: true
 DISA_STIG_RHEL_10_200020: true
-DISA_STIG_RHEL_10_200050: true
 DISA_STIG_RHEL_10_200070: true
 DISA_STIG_RHEL_10_200090: true
 DISA_STIG_RHEL_10_200530: true
@@ -104,6 +103,7 @@ DISA_STIG_RHEL_10_400130: true
 DISA_STIG_RHEL_10_400135: true
 DISA_STIG_RHEL_10_400150: true
 DISA_STIG_RHEL_10_400155: true
+DISA_STIG_RHEL_10_400175: true
 DISA_STIG_RHEL_10_400185: true
 DISA_STIG_RHEL_10_400190: true
 DISA_STIG_RHEL_10_400195: true
@@ -472,6 +472,7 @@ file_ownership_audit_configuration: true
 file_ownership_home_directories: true
 file_ownership_sshd_private_key: true
 file_ownership_sshd_pub_key: true
+file_ownership_var_log_audit_stig: true
 file_permission_user_bash_history: true
 file_permission_user_init_files: true
 file_permissions_at_allow: true
